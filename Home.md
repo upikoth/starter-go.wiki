@@ -10,6 +10,7 @@
 + создаем новый репозиторий в github
 + Settings -> General. Automatically delete head branches (настраиваем автоудаление веток после слияния)
 + коммитим и пушим в новый репозиторий
++ npm install -g nodemon (устанавливаем для hot reload, если еще не установлен)
 
 ## Env переменные
 
