@@ -17,6 +17,7 @@
 + прогоняем миграции
 + заменяем starter-go на название нового проекта
 + git config core.hooksPath .githooks (добавление выполнения скриптов перед коммитом)
++ Если репозиторий приватный, нужно добавать строчку, перед тем как спулить образ echo ${{ secrets.UPIKOTH_PACKAGES_READ }} | docker login ghcr.io --username upikoth --password-stdin
 + коммитим и пушим в новый репозиторий
 + в описание добавляем ссылку на swagger
 
